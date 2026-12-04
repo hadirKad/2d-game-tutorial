@@ -1,6 +1,6 @@
 # 2D Platformer Tutorial (Godot 4)
 
-A small 2D pixel-art platformer made with **Godot 4.5**, used as the base project for a beginner game development workshop.
+A small 2D pixel-art platformer made with **Godot 4.5**, used as the base project for a beginner game development workshop. It is based on Brackeys' [Godot beginner tutorial](https://youtu.be/LOhfqjmasi0), with an added player state machine.
 
 You play a little knight who runs and jumps across platforms, collects coins and avoids slimes. Falling off the level or touching a slime makes you die and the level restarts.
 
@@ -125,6 +125,6 @@ Exported builds (`*.exe`, `*.pck`) are ignored by Git and should not be committe
 
 ## Credits
 
+- Based on the tutorial [How to make a Video Game - Godot Beginner Tutorial](https://youtu.be/LOhfqjmasi0) by **Brackeys**. Watch it if you want a step-by-step video version of this project.
+- Sprites, music, sounds and font: [Brackeys Platformer Bundle](https://brackeysgames.itch.io/brackeys-platformer-bundle). Check the license on that page before reusing the assets in your own projects.
 - Game engine: [Godot Engine](https://godotengine.org)
-- Pixel font: PixelOperator8
-- Sprites, music and sounds: see the original asset pack's license before reusing them in your own projects
